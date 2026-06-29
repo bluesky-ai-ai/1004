@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ===========================
+     초보자용 수정 위치
+     홈페이지 제목
+=========================== -->
+    <title>나 승준 | 자기소개</title>
+
+    <!-- 구글 웹폰트 불러오기 (이름 글씨체를 꾸미기 위한 서체들) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Jua&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Malgun Gothic", Arial, sans-serif;
+            background: #f4f8fb;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        header {
+            background: white;
+            padding: 80px 20px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        header h1 {
+            font-size: 3.5rem; /* 글씨 크기를 살짝 키웠습니다 */
+            color: #1f4e79;
+            margin-bottom: 15px;
+            
+            /* [초보자 가이드] 이름의 글씨체를 바꾸는 곳입니다.
+               원하는 스타일에 맞춰 아래의 서체 이름 중 하나로 변경해 보세요.
+               - 'Noto Serif KR' : 세련되고 신뢰감을 주는 명조체 (기본 적용)
+               - 'Black Han Sans' : 크고 웅장한 느낌의 검은고딕체
+               - 'Jua' : 동글동글하고 귀여운 주아체
+            */
+            font-family: 'Noto Serif KR', serif;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-bottom: 12px;
+        }
+
+        .contact {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 22px;
+            background: #1f4e79;
+            color: white;
+            border-radius: 30px;
+        }
+
+        section {
+            padding: 70px 20px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #1f4e79;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+        }
+
+        .card h3 {
+            color: #1f4e79;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background: #1f4e79;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        button {
+            margin-top: 35px;
+            padding: 14px 28px;
+            border: none;
+            background: #1f4e79;
+            color: white;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #15395a;
+        }
+
+        #message {
+            margin-top: 20px;
+            font-weight: bold;
+            color: #1f4e79;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ===========================
+     초보자용 수정 위치
+     이름 / 소개 / 이메일
+=========================== -->
+
+    <header>
+        <div class="container">
+            <h1>나 승준</h1>
+
+            <p>나리스솔루션 CEO입니다.</p>
+
+            <div class="contact">
+                📧 <a href="mailto:na@naris.kr" style="color: inherit; text-decoration: none;">na@naris.kr</a>
+            </div>
+
+            <br>
+
+            <button onclick="showMessage()">
+                방문해 주셔서 감사합니다
+            </button>
+
+            <p id="message"></p>
+        </div>
+    </header>
+
+    <!-- ===========================
+     초보자용 수정 위치
+     카드 내용
+=========================== -->
+
+    <section class="container">
+
+        <h2>나를 소개하는 3가지</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>🏢 CEO</h3>
+                <p>
+                    나리스솔루션을 운영하며 새로운 사업과 성장을 위해 꾸준히 도전하고 있습니다.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🌏 글로벌 비즈니스</h3>
+                <p>
+                    해외 브랜드 수입과 수출, 글로벌 시장 진출에 관심을 가지고 있습니다.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🚀 새로운 도전</h3>
+                <p>
+                    마케팅, AI, 디지털 기술을 배우며 더 나은 회사를 만들기 위해 노력하고 있습니다.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        © 2026 나 승준. All Rights Reserved.
+    </footer>
+
+    <script>
+        // ===========================
+        // 초보자용 수정 위치
+        // 버튼을 눌렀을 때 나타나는 문구
+        // ===========================
+        function showMessage() {
+            document.getElementById("message").innerHTML =
+                "제 홈페이지를 방문해 주셔서 감사합니다!";
+        }
+    </script>
+
+</body>
+
+</html>
